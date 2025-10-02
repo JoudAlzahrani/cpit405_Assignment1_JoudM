@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact - Joud Alzahrani</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="contact-page">
+  <!-- Header -->
+  <header class="topbar">
+    <div class="title">
+      <h1>Joud Alzahrani</h1>
+      <h2>Information Technology Student</h2>
+    </div>
+    <nav class="topnav">
+      <ul>
+        <li><a href="index.html">CV</a></li>
+        <li><a href="schedule.html">Class Schedule</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Layout -->
+  <main class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <img src="images/profile.jpg" alt="Profile" class="avatar" />
+
+      <h3 class="contact-title">Contact</h3>
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="icon-box">
+            <img src="images/gmail-icon.png" alt="Email">
+          </div>
+          <a href="mailto:joudxi@gmail.com">joudxi@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <div class="icon-box">
+            <img src="images/phone-icon.png" alt="Phone">
+          </div>
+          <a href="tel:+966570131040">+966570131040</a>
+        </div>
+      </div>
+
+      <div class="social">
+        <a href="https://x.com/iixjud?s=21&t=nKUtvlZLUTYvB8Vq3LtkYw" target="_blank"><img src="images/x-icon.png" alt="X"></a>
+        <a href="https://www.linkedin.com/in/joud-alzahrani-8ba32a319/" target="_blank"><img src="images/linkedin-icon.png" alt="LinkedIn"></a>
+      </div>
+    </aside>
+
+    <!-- Contact Form -->
+    <section class="content">
+      <div class="card">
+        <h3>Contact Form</h3>
+        <form action="https://webhook.site/68e08bae-e933-493e-9d8e-80cc75308eca" method="POST" class="contact-form">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email">
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <label>Message Type:</label>
+          <div class="radio-group">
+
+            <input type="radio" id="complaint" name="type" value="Complaint">
+            <label for="complaint">Complaint</label>
+
+            <input type="radio" id="inquiry" name="type" value="Inquiry">
+            <label for="inquiry">Inquiry</label>
+          </div>
+
+          <button type="submit" class="btn">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bottombar">
+    <p>&copy; 2025 Joud Alzahrani</p>
+  </footer>
+</body>
+</html>
